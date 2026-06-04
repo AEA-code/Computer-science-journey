@@ -4,6 +4,7 @@ A Python scientific calculator built as part of my Computer Science learning jou
 - Addition
 - Subtraction
 - Multiplication
+- Division
 - Square Root
 - Powers
 - Factorial
