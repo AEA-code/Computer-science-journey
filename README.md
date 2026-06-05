@@ -8,6 +8,10 @@ A Python scientific calculator built as part of my Computer Science learning jou
 - Square Root
 - Powers
 - Factorial
+- Logarithm (log) Calculation
+
+
+The project is built in Python and is part of my computer Science learning journey 
 
 ## Author
 Avorkpo Elolo Abednego
