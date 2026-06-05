@@ -28,6 +28,9 @@ def power(base, exponent):
 def sqrt(x):
     return x ** 1/2
 
+def calculate_log():
+    return 
+
 # This function is used to get a floating-point number input from the user, with error handling to ensure that the input is valid.
 def get_float(prompt):
     while True:
@@ -54,17 +57,53 @@ def main():
     print("5. factorial")
     print("6. power")
     print("7. SquareRoot")
-    print("8. quit")
+    print("8. calculate_log")
+    print("9. quit")
 # The program runs in a loop, allowing the user to perform multiple calculations 
     while True:
-        choice = input("Enter choice (1/2/3/4/5/6/7/8): ").strip()
+        choice = input("Enter choice (1/2/3/4/5/6/7/8/9): ").strip()
 
-        if choice == "8":
+        if choice == "9":
             print("Goodbye!")
             break
 
-        if choice not in {"1", "2", "3", "4", "5", "6", "7", "8"}:
-            print("Invalid choice. Please choose 1-8.")
+        if choice not in {"1", "2", "3", "4", "5", "6", "7", "8", "9"}:
+            print("Invalid choice. Please choose 1-9.")
+            continue
+
+        # this calculate the log of a number base on the user choice
+        if choice == "8":
+            import math
+            print("\n choose the log options")
+            print("1. natural log In")
+            print("2. Base 10")
+            print("3. Custom (a,base)")
+            try:
+                choice = input('Enter Choice ("1", "2", "3")')
+                if choice == "1":
+                    a =float(input("Pease enter non negative number: "))
+            # compute natural base        
+                    if a <= 0:
+                        print("Error: number must be greater than 0")
+                    result = math.log(a)
+                    print(f"The ln{a} is {result}")
+
+            # compute log in base 10
+
+                if choice == "2":
+                    a =float(input("Pease enter non negative number: "))
+                    result = math.log10(a)
+                    print(f"The log {a} base 10 is {result}")
+            # compute log in user choice of base
+                if choice == "3":
+                    a =float(input("Pease enter non negative number: "))
+                    base = int(input("Enter the base number: "))
+                    if a <= 0 or a == 1:
+                        print("Error: number must be non negative number and not equal to one")
+                    result = math.log(a,base)
+                    print(f"The log of {a} to base of {base} is {result}")
+            except ValueError:
+                print("Enter a valid choice")
             continue
         # 
         if choice == "7":
