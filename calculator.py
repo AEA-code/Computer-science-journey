@@ -1,3 +1,4 @@
+
 # A calculator that performs basic calculations with validation and a simple menu loop.
 
 def add(a, b):
@@ -58,18 +59,20 @@ def main():
     print("6. power")
     print("7. SquareRoot")
     print("8. calculate_log")
-    print("9. quit")
+    print("9. Square")
+    print("10. quit")
 # The program runs in a loop, allowing the user to perform multiple calculations 
     while True:
-        choice = input("Enter choice (1/2/3/4/5/6/7/8/9): ").strip()
+        choice = input("Enter choice (1/2/3/4/5/6/7/8/9/10): ").strip()
 
-        if choice == "9":
+        if choice == "10":
             print("Goodbye!")
             break
 
-        if choice not in {"1", "2", "3", "4", "5", "6", "7", "8", "9"}:
-            print("Invalid choice. Please choose 1-9.")
+        if choice not in {"1", "2", "3", "4", "5", "6", "7", "8", "9", "10"}:
+            print("Invalid choice. Please choose 1-10.")
             continue
+        
 
         # this calculate the log of a number base on the user choice
         if choice == "8":
@@ -118,8 +121,8 @@ def main():
 
 
         if choice == "6":
-            base = get_int("Enter the base")
-            exponent = get_int("Enter the exponent")
+            base = get_int("Enter the base: ")
+            exponent = get_int("Enter the exponent: ")
             print(f"{base} raised to the power of {exponent} is {power(base,exponent)}")
 
         if choice == "5":
